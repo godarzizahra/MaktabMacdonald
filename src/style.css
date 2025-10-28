@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: vazir;
+  src: url(../assets/font/Vazir-Regular-FD.woff2);
+  font-style: normal;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f173;
+  border-radius: 10px;
+  margin: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #727171;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5555558e;
+}
