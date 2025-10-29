@@ -1,4 +1,4 @@
-import { updateCartTotal } from '../modules/carts.js';
+import { updateCartTotal } from '../component/carts.js';
 
 export function attachEvents() {
   document.querySelectorAll('.card').forEach((card) => {

@@ -1,7 +1,8 @@
-import './style.css';
+import { renderProducts } from './component/render.js';
+import { handleDiscount, handleOrder } from './component/carts.js';
 
-document.querySelector('#app').innerHTML = `
-  
-`;
-
-setupCounter(document.querySelector('#counter'));
+document.addEventListener('DOMContentLoaded', () => {
+  renderProducts();
+  handleDiscount();
+  handleOrder();
+});
